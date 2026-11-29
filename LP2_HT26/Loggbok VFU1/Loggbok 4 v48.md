@@ -97,6 +97,33 @@ Tyvärr gick mitt sista tåg 19:08, så jag hann inte stanna på självaste prog
 
 Innan allt kom igång gick tjuvlarmet. Jag tror det var vi som trippade larmet, men hela skolan borde varit avlarmad. Vi gänget tyckte vi hörde några lustiga ljud när vi var på väg ut. Senare gick larmet ännu en gång, så det kanske inte bara var vi VFU:are. 
 
+#### AU 261127 Fredag Ma1c (HJ)
+**Fokus:** Något jag kan ta med mig i min undervisning?
+Denna auskultation blev lite speciell, då vi delar lektionen lite. 
+
+#### AU 261127 Fredag Teknik spec. (JH)
+**Fokus:** Vad gör man på teknik spec.?
+Fungerar som ett intro på vår grundläggande datateknik.
+Denna lektionen handlar om aritmetik med binära tal, och detta segment kommer sluta i en 7-segment display.
+
+JH har kul humor.
+
+Kursen blir, liksom matte specialisering, fri i form. Denna kurs riktar sig mot IT-inriktningen. Tidigare varit en tillämpad webbutvecklingskurs. Det centrala innehållet kan tolkas väldigt fritt i denna kursen.
+
+Addition (som vanligt, i bas 2)
+Subtraktion: addition med 2-komplement (invertera, +1)
+Multiplikation: Uppställning med upprepad addition av bit shift vänster.
+Division: med 2^x så bitshiftar man höger x gånger.
+
+Alla räknesätt kan återskapas med binära tal så länge vi har adderare och bitshift.
+
+#### AU 261127 Fredag Teknik n1 (JH)
+**Fokus:** Hur skiljer sig teknik nivå 1 mellan LBS och Hulebäck? Hur beter sig klassen annorlunda från när jag har dem?
+
+Klassen är väldigt tyst och respektfulla under genomgången.
+
+Väldigt tydlig skillnad i undervisningsformen, men det är förmodligen då Hulebäckarna är inne på hållbar utveckling just nu. Jag minns att det var ett moment för LBS:arna också, men inte förrän nästa termin.
+
 ### Egen undervisning
 #### EU 261125 Onsdag Ma1c Lån, ränta, amortering, även kalkylblad (responsiv undervisning)
 En helt annan typ av lektion från vad jag brukar göra.
@@ -105,12 +132,12 @@ Först tog jag upp en ny ordningsregel: ser jag spel på någons dator får den 
 
 Inledde föreläsningsdelen med uppföljningen av responsiv undervisning. Jag upplevde att när jag gick runt och ställde frågor/lyssnade så kom närmare alla fram till rätt förståelse. Nästa gång hade jag däremot också tagit det i helklass. En specifik elev som kom lite för sent hann jag inte uppmärksamma.
 
-Därefter blev det en kortis på tavlan om vad lån, amortering, och ränta är. Detta ledde naturligt in på kalkylblad och hur man skulle använda det för att summera räntor och beräkna kostnaden på ett lån givet amortering och räntesats. Det gjordes som ett live-demo där jag gick visade ett steg och sedan gick runt för att hjälpa. Geogebra var ganska klumpigt i sin input. Jag hade hellre använt googles kalkylark. Men jag tänkte att geogebra var lämpligt för att de från samma vy senare kommer göra regressioner. 
+Därefter blev det en kortis på tavlan om vad lån, amortering, och ränta är. Detta ledde naturligt in på kalkylblad och hur man skulle använda det för att summera räntor och beräkna kostnaden på ett lån givet amortering och räntesats. Det gjordes som ett live-demo där jag gick visade ett steg och sedan gick runt för att hjälpa. Geogebra var ganska klumpigt i sin input. Jag hade hellre använt googles kalkylark. Men jag tänkte att geogebra var lämpligt för att de från samma vy senare kommer göra regressioner i ma2/fysiklaborationer. 
 
 Demot var en succé, men det tog längre tid än väntat. På en 90-minuters lektion hade vi 20 minuter kvar efter demot. Det fick bli en kort bensträckare och sedan göra uppgifter. 
 
 #### EU 261125 Onsdag MaSpec Skärning mellan linjer och plan (Besök från examinator)
-Nu när jag reflekterar på bussen, hade genomgångens uppgift väldigt kunnat göras till en "tre grupper, tre pennor, tre tavlor"-uppgift med explore-fokus. Kanske lite problematiskt att dela upp hela klassen på endast tre grupper, men klassen är inte jättetor och jag hade behövt sätta upp regler för hur pennan hanteras, typ Wanmins "en pratar, en skriver, resten granskar".
+Nu när jag reflekterar på bussen, hade genomgångens uppgift väldigt kunnat göras till en "tre grupper, tre pennor, tre tavlor"-uppgift med explore-fokus. Kanske lite problematiskt att dela upp hela klassen på endast tre grupper (blir 6 elever per grupp), men klassen är inte jättetor och jag hade behövt sätta upp regler för hur pennan hanteras, typ Wanmins "en pratar, en skriver, resten granskar".
 
 ##### Möte med Examinator (Exa)
 Några saker att tänka på eller bli bättre på:
@@ -118,14 +145,19 @@ Några saker att tänka på eller bli bättre på:
 - Tänka aktivt på att uppmärksamma de som kanske inte tar mycket plats/räcker upp handen.
 - Konsekventa ettor. Med fot -> 2:a, utan fot -> 7:a
 - Kunna säga till på skarpen.
-- Ha med agenda, även bara en kortis och därefter sudda när det blir ont om plats.
+- Ha med agenda, även bara en kortis och därefter sudda när det blir ont om plats. Jag sa att jag inte var helt övertygad om dess effekt, men Exa uppmuntrade mig att tänka på det igen efter kursen som handlar om specialpedagogik
 
 Några bra grejor:
-- Exa tyckte jag använd flera representationsformer för att nå så många som möjligt.
-- Har bra energi i klassrummet
-- Säger till på ett sätt som inte skapar dålig stämning
++ Exa tyckte jag använd flera representationsformer för att nå så många som möjligt.
++ Har bra energi i klassrummet
++ Säger till på ett sätt som inte skapar dålig stämning
 
 #### EU 261126 Torsdag MaSpec Vinklar i rymden
+Trots att jag gillar en avslutande uppgift, så tenderar jag skippa den och använda som inledande tankenöt nästa gång istället.
+
+Jag saknar ord, men jag kände med "kognitivt utmattad" under denna lektionen. Henrik sa att det inte var något som märktes.
+
+Lyckades få många elever som "latade" sig att börja räkna. En såg jag väldigt sent, bara 20 minuter innan lektionen slutade, men jag tror också den eleven anlände senare. 
 
 ###### 💡 Reflektionsmall egen lektion
 *➕ Beskriv det som var **positivt**, bra, konstruktivt med din lektion och ditt lektionsupplägg eller i den situation som har inträffat.*
