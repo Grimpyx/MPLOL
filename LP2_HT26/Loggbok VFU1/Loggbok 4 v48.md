@@ -5,15 +5,18 @@
 |Mån|8:30|18:50|620 (öppet hus)|
 |Ons|8:30|16:00|450|
 |Tor|8:30|14:00|330|
-|Fre|8:30|||
+|Fre|8:30|15:00|390|
 
 #### Auskultationer
 | Dag | Kurs | Område | Lärare | Tid (min) |
 |-----|------|--------|--------|-----------|
-|Mån|Ma3c|Tillämpningar|ET|75|
+|Mån|Ma3c|Tillämpningar derivata|ET|75|
 |Mån|Ma1c|Repetition kap 2|SM|85|
-|Fre|TkSpec|?|JH|65|
-|Fre|Tkn1|?|JH|80|
+|Mån|Ma1c|Räkning|HJ|90|
+|Mån|Mentorstid|-|HJ|45|
+|Fre|Ma1c|Kausalitet och korrelation|HJ|90|
+|Fre|TkSpec|Aritmetik med binära tal|JH|65|
+|Fre|Tkn1|Hållbar utveckling|JH|80|
 
 #### Egna lektioner
 | Dag | Kurs | Område | Tid (min) |
