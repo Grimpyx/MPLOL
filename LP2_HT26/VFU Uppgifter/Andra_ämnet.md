@@ -3,7 +3,7 @@
 Fokusera på vilka likheter och skillnader du ser i undervisningens upplägg jämfört med en matematiklektion.
 Gör en reflektion kring detta utifrån lektion(erna) du auskulterat.**
 
-Jag besökte flera lektioner, på lite olika skolor.
+Jag besökte flera lektioner på två olika skolor.
 
 #### Tekniklektioner på LBS
 **Teknik nivå 1:** Två lektioner 261116 & 261201.

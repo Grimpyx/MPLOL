@@ -1,25 +1,26 @@
-# Loggbok V#
+# Loggbok V49
 #### Tid på skolan
 | Dag | Start | Slut | Tid (min) |
 |-----|-------|------|-----------|
-|||||
+|Tis|9:00|16:00|420|
+|Tor|8:00|||
+|Fre|9:00|16:00||
 
 #### Auskultationer
 | Dag | Kurs | Område | Lärare | Tid (min) |
 |-----|------|--------|--------|-----------|
-|||||
-|||||
-|||||
-|||||
-|||||
+|Tis|Teknik nivå 1|Samarbete och 3D-modellering|JL|70|
+|Tis|Teknik nivå 2|Brobygge|JL|65|
+|Tis|Konstruktion 1|Stor projektuppgift|JL|155|
+|Tor|Ma1c|HJ|90|
+|Tor|MaSpec|HJ|90|
+|Fre|Teknik nivå 2|||
+|Fre|Teknik spec.|||
+|Fre|Teknik nivå 1|||
 
 #### Egna lektioner
 | Dag | Kurs | Område | Tid (min) |
 |-----|------|--------|-----------|
-|||||
-|||||
-|||||
-|||||
 |||||
 
 ## Reflektioner
@@ -55,9 +56,46 @@ Det var inte lätt att tolka ämnet konstruktion. Det kändes som om det handlad
 
 JL berättade att kursen stramas åt ordentligt nästa år vid övergång från GY11 till GY25, där samma nivå av frihet inte kommer vara tillåtet.
 
-### Egen undervisning
-#### EU ÅÅMMDD VECKODAG KURS OMRÅDE
-Brödtext
+#### AU 261203 Torsdag Ma1c
+**Fokusområde:** Idag börjar repetition inför NP. Hur lägger handledaren upp en sådan lektion? Tar han reda på vad som behöver repeteras? Gamla NP?
+NP har tre delar. Totalt 4h.
+Delar B C D: utan (endast svar), utan, med miniräknare.
+Henrik hade skrivit ut B C D och bedömningsanvisning (enkelt facit, inte lösningsförslagen). Dessa ska eleverna arbeta med kommande idag och imorgon. Det gjordes ingen genomgång på tavlan.
+
+#### AU 261203 Torsdag MaSpec
+**Fokusområde:** Handledarens matematiska språk under genomgång.
+Kort repetition om vinklar: linje-linje, linje-plan, plan-plan. Nämner ett intressant sätt att se på räta linjens ekvation:
+$y=kx+m$ låt $x=t$. Såhär blir linjens olika former i 2D:
+$$\text{Parameterform: }\begin{cases}y=kt+m \\ x=t\end{cases} \quad \text{ Vektorform: } \begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}0\\m\end{bmatrix}+\begin{bmatrix}1\\k\end{bmatrix}t$$
+
+Elever får instruktioner om vilka sidor/uppgifter eleverna ska räkna. Handledaren smyger in lite på avståndsproblem, så de är redo inför nästa lektion (onsdag om två veckor)
+
+Vi pratade om att nu när vi bytt kursbok så kan det vara användbart att titta på ett område i boken som eleverna känner igen, för att förstå och vänja sig vid det nya formatet. T.ex. vinkelproblem.
+
+Efter eleverna räknat ett tag så avbryter handledaren för att gå igenom en uppgift, eller mer specifikt går igenom ett sätt att definiera plan på: att använda basvektorer.
+
+Skärningsproblem som jag kan ta som introduktionsuppgift:
+> $$\begin{aligned}
+\text{Sfär } S & \text{: } \quad x^2+y^2+z^2=1 \\
+\text{Plan } \pi & \text{: } \quad 2x+y=0
+\end{aligned}$$
+> Skär i
+> $$\begin{cases}x^2+y^2+z^2=1 \\ 2x+y=0\end{cases} \quad \Rightarrow \quad \begin{cases}x^2+y^2+z^2=1 \\ y=-2x\end{cases}$$
+>
+> $$x^2+4x^2+z^2=1 \Rightarrow 5x^2+z^2=1$$
+>
+> $$\begin{cases}5x^2+z^2=1 \\ y=-2x\end{cases}$$
+
+
+#### AU 261204 Fredag Teknik nivå 2
+**Fokusområde:** 
+
+#### AU 261204 Fredag Teknik spec.
+**Fokusområde:** 
+
+#### AU 261204 Fredag Teknik nivå 1
+**Fokusområde:** 
+
 
 ###### 💡 Reflektionsmall egen lektion
 *➕ Beskriv det som var **positivt**, bra, konstruktivt med din lektion och ditt lektionsupplägg eller i den situation som har inträffat.*
