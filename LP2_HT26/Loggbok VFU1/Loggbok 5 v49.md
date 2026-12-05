@@ -3,8 +3,8 @@
 | Dag | Start | Slut | Tid (min) |
 |-----|-------|------|-----------|
 |Tis|9:00|16:00|420|
-|Tor|8:00|||
-|Fre|9:00|16:00||
+|Tor|8:00|15:00|420|
+|Fre|8:30|15:15|405|
 
 #### Auskultationer
 | Dag | Kurs | Område | Lärare | Tid (min) |
@@ -14,9 +14,9 @@
 |Tis|Konstruktion 1|Stor projektuppgift|JL|155|
 |Tor|Ma1c|HJ|90|
 |Tor|MaSpec|HJ|90|
-|Fre|Teknik nivå 2|||
-|Fre|Teknik spec.|||
-|Fre|Teknik nivå 1|||
+|Fre|Teknik nivå 2|Prov|JH|80|
+|Fre|Teknik spec.|Fler grindar|JH|65|
+|Fre|Teknik nivå 1|Debattförberedelse|JH|80|
 
 #### Egna lektioner
 | Dag | Kurs | Område | Tid (min) |
@@ -33,11 +33,11 @@ Likheter/skillnader jämfört med matematiken.
 Kursen blir indelad i områden, liksom i matematiken med kapitel. Däremot är det inte så mycket nytt i tekniken varje lektion som det är i matematiken.
 
 1. Typiskt format på en lektion?
-**
+*Arbetsstund där läraren har rollen att vägleda*
 2. Typiskt format på examination?
 *Inlämningsuppgifter. 2-3 Laborationer.*
-3. Hur skiljer sig undervisningen åt från andra ämnen? Exempel?
-**
+3. Hur skiljer sig undervisningen åt från andra matematik? Exempel?
+*Projekt, labbar, inlämningar*
 4. Hur anpassas ämnets innehåll efter elevgruppen och inriktning/profil? 
 *Arbete i Maya/Blender. Nuvarande uppgift behandlar design av "Evil villain lair" vilket inte känns som en vanlig typ av uppgift.*
 
@@ -88,13 +88,41 @@ Skärningsproblem som jag kan ta som introduktionsuppgift:
 
 
 #### AU 261204 Fredag Teknik nivå 2
-**Fokusområde:** 
+**Fokusområde:** Prov idag, så provuppstart och hur ett teknikprov kan se ut.
+
+Provet ges i kunskapsmatrisen.
+Två delar. A: fokus på att **skriva** kod (och förklara begrepp), B: fokus på att **tolka** kod.
+
+Eleverna kan inte kompilera och testa det de skriver i del A, men JH förtydligar att syntaxfel inte spelar roll (de har inte provet syntax highlighting eller code completion).
+
+Provet fungerar som ett komplement till det projektarbete de gjort, för att säkra att alla hängt med. Minskar risk att någon "free-loadar". 
+
+Ju längre in provet eleven kommer desto svårare blir frågorna.
+
+**Efter lektionen:**
+Låser del B innan A är klart för att eleverna inte ska kunna avläsa lösningar, praxis, och sådant.
+
+Mekanik i alla nivåer för att verkligen förbereda inför ingenjörsstudier.
+
+En rolig grej med teknik är att man som lärare får man lära sig mycket. CAD, hållfasthet även fast man aldrig läst det
+
+Det tar tid att designa en kurs. Flera år.
+
+Mycket teaching to the test i just matematiken, men tekniken är mer frånkopplad.
 
 #### AU 261204 Fredag Teknik spec.
-**Fokusområde:** 
+**Fokusområde:** Elevinteraktion
+JH har rolig agenda: börjar alltid med "Hej" och slutar med "Hejdå hh:mm"
+Karnaugh-minimering av grindnät.
+JH använder tekniska begrepp mycket väl.
+JH är konsekvent i variabelnamn. a,b,c inputs och Y output
+JH Kunde varit något mer noga med hur man skriver operationer på formen "SOP". Typ '+' betyder 'eller'.
+Formatet är Genomgång och sedan uppgifter, likt matematiken.
+Under arbetsstunden går sedan JH runt och hjälper till att förtydliga saker. Han checkar också in med de som inte räcker upp handen.
 
 #### AU 261204 Fredag Teknik nivå 1
-**Fokusområde:** 
+**Fokusområde:** Upplägg
+Detta är sista lektionen för elever att förbereda sig inför en kommande debatt. Eleverna har i uppgift att representera den positiva sidan för en energikälla. De ska alltså argumentera för att ha ett energislag som enda energikälla i Sverige. Lektionen blir ganska laid back för JH där eleverna får gå till valfri plats, samarbeta, och vässa sina argument. När debatten väl varit igång en stund så kan det bli lite segt, och för det har JH planerat en "battle royale" där de får rösta ut varandra tills endast två grupper är kvar. De som röstats ut får sedan utse en vinnare bland de två som är kvar.
 
 
 ###### 💡 Reflektionsmall egen lektion

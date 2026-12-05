@@ -35,7 +35,7 @@ Sammanfatta dina tankar och reflektioner från samtalet här i loggboken.**
 
 Andra ämnet intervju - lärarens/lärarnas namn och ämnesområden:
 
-**JL på LBS:**
+#### JL på LBS:
 Mycket anpassning efter profil, där just produktutveckling och designelement ofta kopplas till just varan datorspel/tvspel.
 
 En av de roligaste aspekten är det praktiska, även om JL känner sig väldigt begränsad av budget. JL pratar om bygge av broar och katapulter. Förutom budget-begränsningar så finns det ibland licenser. Till exempel måste elever som väljer att jobba i Autodesk Maya att vara inne på skolnätverket. Det går alltså inte att arbeta hemma eller på annan plats. 
@@ -47,10 +47,15 @@ Elever brukar uppskatta teknikens anknytning till verkligheten
 Hela ämnet kan vid planering läggas upp med en tydlig röd tråd.
 LGY11 tillät väldigt mycket tolkning och anpassning. GY25 har gjort innehållet mer explicit definierat, vilket är lite tråkigt.
 
-**JH på Hulebäck:**
-- Vad är roligast för läraren?
-- Vad är svårt för läraren?
-- Vad uppskattar elever med kursen?
+#### JH på Hulebäck:
+**Vad är roligast för läraren?**
+Till skillnad från matematik så förändras teknikvärlden hela tiden. Det finns otänkbart många sätt man kan undervisa på, och med nya fokusområden så får man som lärare många möjligheter att lära sig nya saker.
+
+**Vad är svårt för läraren?**
+För att ett kursupplägg verkligen ska bli bra måste det itereras över lång tid. I matten kan det räcka att följa en bok och lägga upp det så allt hinner gås igenom. I tekniken finns det ett så högt tak i kreativitet och kvalitet att det tar många år innan man kan bli helt nöjd med upplägget.
+
+**Vad uppskattar elever med kursen?**
+
 
 #### Sammanfattning
 
