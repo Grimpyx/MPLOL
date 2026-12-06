@@ -12,8 +12,8 @@
 |Tis|Teknik nivå 1|Samarbete och 3D-modellering|JL|70|
 |Tis|Teknik nivå 2|Brobygge|JL|65|
 |Tis|Konstruktion 1|Stor projektuppgift|JL|155|
-|Tor|Ma1c|HJ|90|
-|Tor|MaSpec|HJ|90|
+|Tor|Ma1c|Repetition NP|HJ|90|
+|Tor|MaSpec|Skärningsproblem forts.|HJ|90|
 |Fre|Teknik nivå 2|Prov|JH|80|
 |Fre|Teknik spec.|Fler grindar|JH|65|
 |Fre|Teknik nivå 1|Debattförberedelse|JH|80|
@@ -60,7 +60,7 @@ JL berättade att kursen stramas åt ordentligt nästa år vid övergång från 
 **Fokusområde:** Idag börjar repetition inför NP. Hur lägger handledaren upp en sådan lektion? Tar han reda på vad som behöver repeteras? Gamla NP?
 NP har tre delar. Totalt 4h.
 Delar B C D: utan (endast svar), utan, med miniräknare.
-Henrik hade skrivit ut B C D och bedömningsanvisning (enkelt facit, inte lösningsförslagen). Dessa ska eleverna arbeta med kommande idag och imorgon. Det gjordes ingen genomgång på tavlan.
+Henrik hade skrivit ut B C D och bedömningsanvisning (enkelt facit, inte lösningsförslagen). Dessa ska eleverna arbeta med idag och imorgon. Det gjordes ingen genomgång på tavlan.
 
 #### AU 261203 Torsdag MaSpec
 **Fokusområde:** Handledarens matematiska språk under genomgång.
