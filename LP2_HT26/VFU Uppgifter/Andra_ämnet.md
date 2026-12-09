@@ -46,8 +46,8 @@ Eleverna tycker ett av de roligaste aspekten med tekniken är det praktiska. De 
 
 Kreativiteten får verkligen ta sin plats i tekniken. Lärarens roll blir mer som en handledare och problemlösare snarare än föreläsare. Ofta hjälper läraren elever utveckla sina idéer.
 
-Hela ämnet kan vid planering läggas upp med en tydlig röd tråd.
-LGY11 tillät väldigt mycket tolkning och anpassning. GY25 har gjort innehållet mer explicit definierat, vilket är lite tråkigt.
+Hela ämnet kan vid planering läggas upp med en tydlig röd tråd där alla moment bygger på varandra.
+LGY11 tillät väldigt mycket tolkning och anpassning. Tyvärr har GY25 gjort innehållet mer explicit definierat, vilket är lite tråkigt.
 
 **Vad är svårt för läraren?**
 JL känner sig väldigt begränsad av budget för de praktiska uppgifternas form, och tänker då specifikt på bygge av broar och katapulter. Det finns också licenser som måste hanteras. De kostar pengar, men har ibland också begränsningar i deras användning; till exempel måste elever som väljer att jobba i Autodesk Maya vara inne på skolnätverket. Det går alltså inte att arbeta hemma eller på annan plats (något jag själv kännt av på Hulebäck när man inte kan logga in på tjänster utanför skolnätverket på sin privata dator).
