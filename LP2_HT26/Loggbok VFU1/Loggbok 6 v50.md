@@ -1,8 +1,9 @@
-# Loggbok V#
+# Loggbok V50
 #### Tid på skolan
 | Dag | Start | Slut | Tid (min) |
 |-----|-------|------|-----------|
-|||||
+|Mån|8:30|15:15|405|
+|Tis|8:00|16:45|525|
 
 #### Auskultationer
 | Dag | Kurs | Område | Lärare | Tid (min) |
@@ -12,8 +13,6 @@
 |||||
 |||||
 |||||
-LA
-10:25-11:50
 
 #### Egna lektioner
 | Dag | Kurs | Område | Tid (min) |
@@ -74,7 +73,7 @@ LA går runt och säkrar att alla elever KOMMER IGÅNG!
 Vi hade ett treligt samtal om språk och begrepp, hur lärarens lektionsformat och undervisning kan hjälpa bygga på just det.
 
 ### Egen undervisning
-#### EU 261210 Torsdag MaSpec OMRÅDE
+#### EU 261210 Torsdag MaSpec Projektioner
 Brödtext
 
 ###### 💡 Reflektionsmall egen lektion

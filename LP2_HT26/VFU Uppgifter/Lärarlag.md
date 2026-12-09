@@ -37,12 +37,12 @@ Snack om friluftsdag i januari.
 ## Arbetslagsmöte på Hulebäck
 **Dagordning:**
 - Nya datumförslag för Erasmus (EU utbytesprogram)
-Erasmus cicilien
+Erasmus Sicilien
 - Elevinfo
 Gällande en elev som har sömnproblematik. Kontakt med BUP, tar medicin. Har diagnos. Informerar övriga teamet.
 Ny medicinering för en annan elev i trean. Snackar om att det drabbar hårt elever i trean som "kraschar" då det sista betyget ersätter det gamla. Det kan i sådana fall kanske var att föredra att sätta sträck (? eller F:a?) sista kursen.
 - Inköp julkalas
-Diskuterar användning av summa.
+Diskuterar användning av budget.
 
 Andra delen av mötet var en föreläsning av elevhälsoteamet. De informerade om panikångest och paniksyndrom. Sist var det en lite uppföljning på "Stör döden", en konferens de hade i september om självmord.
 
