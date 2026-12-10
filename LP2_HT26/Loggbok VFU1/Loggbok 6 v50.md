@@ -1,21 +1,14 @@
-# Loggbok V50
+# Loggbok V#
 #### Tid på skolan
 | Dag | Start | Slut | Tid (min) |
 |-----|-------|------|-----------|
-|Mån|8:30|15:15|405|
-|Tis|8:00|16:45|525|
+|||||
 
 #### Auskultationer
 | Dag | Kurs | Område | Lärare | Tid (min) |
 |-----|------|--------|--------|-----------|
 |Tis|Ma3c||UT|60|
 |Tis|Naturkunskap 1b|Livscykelanalys|LA|85|
-<<<<<<< Updated upstream
-|||||
-|||||
-|||||
-=======
->>>>>>> Stashed changes
 
 #### Egna lektioner
 | Dag | Kurs | Område | Tid (min) |
@@ -72,13 +65,12 @@ LA går runt och säkrar att alla elever KOMMER IGÅNG!
 Vi hade ett treligt samtal om språk och begrepp, hur lärarens lektionsformat och undervisning kan hjälpa bygga på just det.
 
 ### Egen undervisning
-<<<<<<< Updated upstream
-#### EU 261210 Torsdag MaSpec Projektioner
-Brödtext
-=======
 #### EU 261210 Torsdag MaSpec Projektioner (Inspelning 2)
-Se loggbok.
->>>>>>> Stashed changes
+Se loggbok för videokommentarer.
+
+Var lite orolig att uppstartsuppgiften var för svår, men när jag gick igenom den med dem så kändes det väldigt bra. På morgonen kom jag på ett bra sätt att visualisera skärningen mellan plan och sfär: använda MPBOLL som sfär och klippa ett stort hål i ett papper. När man visar dem tillsammans och sedan plockar av pappret (planet) så ser man att skärningen blir en cirkel, roterad i rymden på något sätt.
+
+
 
 ###### 💡 Reflektionsmall egen lektion
 *➕ Beskriv det som var **positivt**, bra, konstruktivt med din lektion och ditt lektionsupplägg eller i den situation som har inträffat.*
