@@ -16,22 +16,33 @@ Diskutera bordsvis i ca 3 minuter.
 > Bestäm ekvationen för skärningen mellan sfären $S$ och planet $\pi_1$.
 > $$\begin{aligned}
 \text{Sfär } S & \text{: } \quad x^2+y^2+z^2=1 \\
-\text{Plan } \pi_1 & \text{: } \quad 4x+y=0
+\text{Plan } \pi_1 & \text{: } \quad 2\sqrt2x+y=0
 \end{aligned}$$
 >
 > $\text{Lösning:}$
 > 
-> Skärningen beskrivs av systemet ekvationer som i sin tur beskrier alla gemensamma punkter mellan $S$ och $\pi$.
+> Skärningen beskrivs av systemet ekvationer som i sin tur beskriver alla gemensamma punkter för $S$ och $\pi_1$.
+>
+> Vad förväntar vi oss för skärning? Om det var två plan som skärde varandra så hade vi fått en rät linje. Vad får vi här?
+>
+> ![alt text](image-6.png)
+>
+> Vi börjar med att ställa upp ett ekvationssystem som vanligt.
+>
 > $$\begin{cases}x^2+y^2+z^2=1 \\ 2\sqrt2x+y=0\end{cases} \quad \Rightarrow \quad \begin{cases}x^2+y^2+z^2=1 \\ y=-2\sqrt2x\end{cases}$$
 >
 > Vi lägger in ekvation $(2)$ i ekvation $(1)$.
 > $$x^2+8x^2+z^2=1 \Rightarrow 9x^2+z^2=1$$
 >
-> Vad är det för form? Jo, det beskriver en ellips, med obunden $y$. I verkligheten är $y$ inte obundet. Ekvation $(2)$ gav oss begränsningen: $y=-2\sqrt2x$.
->
 > $$\begin{cases}9x^2+z^2=1 \\ y=-2\sqrt2x\end{cases}$$
 >
-> Nu ska vi använda ett trick: ett variabelbyte. I enhetscirkeln gäller $x=\cos(v)$ och $y=\sin(v)$. Vi gör en liknande grej.
+> Vad är detta?
+> Första ekvationen beskriver en ellips som sträcker sig ut längs y.
+> Andra fungerar som en begränsning. Så i ord kan vi tolka ekvationerna tillsammans som "En ellips som sträcker ut sig längs y-axeln, fast där alla y är begränsade.
+>
+> ![alt text](image-5.png)
+>
+> För att gå vidare använder vi ett variabelbyte. I enhetscirkeln gäller $x=\cos(v)$ och $y=\sin(v)$. Vi gör en liknande grej.
 >
 > $$\begin{aligned}
 9x^2+z^2=1 \\
@@ -42,7 +53,7 @@ Diskutera bordsvis i ca 3 minuter.
 >
 > $$\begin{cases}
 3x=\cos(v)\Rightarrow x=\frac{\cos(v)}{3} \\
-y=-2\sqrt2x=-\frac{2\sqrt2x}{3}\cos(v) \\
+y=-2\sqrt2x=-\frac{2\sqrt2}{3}\cos(v) \\
 z=\sin(v) \end{cases}$$
 >
 > $$\begin{cases}
@@ -52,7 +63,7 @@ z=\sin(v) \end{cases} \quad t \in [0,2\pi)$$
 > ***
 
 ## Normering
-Vad är en normerad vektor? Det är en vektor med längden $1$ och vi brukar benämna en normerad vektor som "v-hatt" och det skrivs $\^v$.
+Vad är en normerad vektor? Det är en vektor med längden $1$ och vi brukar benämna en normerad vektor som "v-hatt" och det skrivs $\^v$. En normerad vektor är alltid en enhetsvektor.
 
 För att normera en vektor, så behöver vi alltså "förkorta" den med dess längd
 
@@ -104,7 +115,7 @@ PA?
 
 ![alt text](image-3.png)
 
-Ett annat sätt att tänka på
+Ett annat sätt att tänka på (Kanske skippar?? Tar det som exit ticket?)
 
 ![alt text](image-4.png)
 
@@ -119,5 +130,11 @@ s.188
 > Dela upp $\vec{a}=\begin{bmatrix}4\\5\end{bmatrix}$ i komposanter där ena komposanten går i riktningen $\^r=\begin{bmatrix}^1/_{\sqrt2} \\ ^1/_{\sqrt2}\end{bmatrix}$
 
 > Beräkna projektionen av $\vec{w}=\begin{bmatrix}4\\5\end{bmatrix}$ på planet $x+2y+3z=0$
+
+> Vad är skärningen mellan $x^2+y^2=1$ och $x+y+z=0$
+
+> Beskriv en spiral (en skruvad linje) på parameterform, alltså varje koordinat som funktion av $t$:
+>
+> $\begin{cases}x=?\\y=?\\z=?\end{cases}$
 
 

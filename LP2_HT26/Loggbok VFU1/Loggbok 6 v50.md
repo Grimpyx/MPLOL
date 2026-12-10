@@ -10,18 +10,17 @@
 |-----|------|--------|--------|-----------|
 |Tis|Ma3c||UT|60|
 |Tis|Naturkunskap 1b|Livscykelanalys|LA|85|
+<<<<<<< Updated upstream
 |||||
 |||||
 |||||
+=======
+>>>>>>> Stashed changes
 
 #### Egna lektioner
 | Dag | Kurs | Område | Tid (min) |
 |-----|------|--------|-----------|
-|||||
-|||||
-|||||
-|||||
-|||||
+|Tor|MaSpec|Projektioner|90|
 
 ## Reflektioner
 ### Auskultationer
@@ -73,8 +72,13 @@ LA går runt och säkrar att alla elever KOMMER IGÅNG!
 Vi hade ett treligt samtal om språk och begrepp, hur lärarens lektionsformat och undervisning kan hjälpa bygga på just det.
 
 ### Egen undervisning
+<<<<<<< Updated upstream
 #### EU 261210 Torsdag MaSpec Projektioner
 Brödtext
+=======
+#### EU 261210 Torsdag MaSpec Projektioner (Inspelning 2)
+Se loggbok.
+>>>>>>> Stashed changes
 
 ###### 💡 Reflektionsmall egen lektion
 *➕ Beskriv det som var **positivt**, bra, konstruktivt med din lektion och ditt lektionsupplägg eller i den situation som har inträffat.*
